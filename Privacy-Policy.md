@@ -1,5 +1,3 @@
-# PRIVACY POLICY
-
 ### reHydrate
 
 PetterBraka we respect the privacy of our users you. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our mobile Application (the “Application”).   Please read this Privacy Policy carefully.  IF YOU DISAGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS THE APPLICATION. 
